@@ -2,8 +2,11 @@
   "clientes": [
     {
       "id": "1",
-      "nomeFazenda": "Fazenda Boa Vista",
-      "cidade": "Muriaé"
+      "nomeFazenda": "Fazenda Bela Vista",
+      "cidade": "Muriaé",
+      "proprietario": "njsnvksnv",
+      "whatsapp": "dblzl~b,~bçzd",
+      "email": "kmkmbvkms@gmail.com"
     },
     {
       "id": "2",
@@ -11,29 +14,9 @@
       "cidade": "Miraí"
     },
     {
-      "id": "1303",
-      "nomeFazenda": "fazenda teste",
-      "cidade": "Muriaé"
-    },
-    {
-      "id": "9c6d",
-      "nomeFazenda": "sdfsdf",
-      "cidade": "sfsdfsdfsdf"
-    },
-    {
-      "id": "7858",
-      "nomeFazenda": "sdfdsfdsf",
-      "cidade": "sdfsdfsdfsd"
-    },
-    {
       "id": "78bf",
       "nomeFazenda": "reinaldo",
       "cidade": "teste"
-    },
-    {
-      "id": "b431",
-      "nomeFazenda": "xxxxxxxxxx",
-      "cidade": "xxxxxxxxxxxxx"
     },
     {
       "id": "61ba",
@@ -70,6 +53,66 @@
       "quantidade": 3,
       "valorTotal": 450,
       "data": "03/03/2026"
+    },
+    {
+      "id": "13dc",
+      "clienteNome": "reinaldo",
+      "produtoNome": "Fertilizante NPK 10-10-10",
+      "quantidade": 5,
+      "valorTotal": 750,
+      "data": "03/03/2026"
+    }
+  ],
+  "fornecedores": [
+    {
+      "id": "1",
+      "nome": "AgroTech Insumos",
+      "cnpj": "00.000.000/0001-00",
+      "telefone": "(31) 99999-9999",
+      "email": "contato@agrotech.com",
+      "endereco": "Rua X, 123 - Belo Horizonte/MG",
+      "produtoFornecido": "Fertilizante NPK 10-10-10",
+      "status": "ativo"
+    },
+    {
+      "id": "2",
+      "nome": "VerdeCampo Defensivos",
+      "cnpj": "12.345.678/0001-22",
+      "telefone": "(34) 98888-7777",
+      "email": "vendas@verdecampo.com.br",
+      "endereco": "Av. Rural, 450 - Uberlândia/MG",
+      "produtoFornecido": "Herbicida Glifosato",
+      "status": "ativo"
+    },
+    {
+      "id": "3",
+      "nome": "Sementes BoaSafra",
+      "cnpj": "98.765.432/0001-55",
+      "telefone": "(16) 97777-6666",
+      "email": "comercial@boasafra.com.br",
+      "endereco": "Rodovia SP-330, Km 280 - Ribeirão Preto/SP",
+      "produtoFornecido": "Sementes de Soja RR",
+      "status": "ativo"
+    },
+    {
+      "id": "4",
+      "nome": "IrrigaMais Sistemas",
+      "cnpj": "45.222.111/0001-90",
+      "telefone": "(62) 96666-5555",
+      "email": "suporte@irrigamais.com.br",
+      "endereco": "Rua das Águas, 89 - Goiânia/GO",
+      "produtoFornecido": "Sistema de Irrigação por Gotejamento",
+      "status": "inativo"
+    },
+    {
+      "id": "5",
+      "nome": "NutriSolo Agrícola",
+      "cnpj": "23.456.789/0001-88",
+      "telefone": "(19) 95555-4444",
+      "email": "contato@nutrisolo.com.br",
+      "endereco": "Av. das Colheitas, 210 - Campinas/SP",
+      "produtoFornecido": "Calcário Agrícola",
+      "status": "ativo"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
